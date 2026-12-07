@@ -10,8 +10,8 @@ const Experience = () => {
       companyUrl: 'https://zoox.com/',
       location: 'Foster City, CA',
       period: 'Jan 2026 – Present',
-      description: 'System Design and Mission Assurance (SDMA) team.',
-      topSkills: [],
+      description: 'Designed and automated perception known-risk and safety-assurance pipelines in Python, PySpark, and Databricks, cutting manual safety metric calculation time by 80%. Built and maintained a full-stack autonomy validation platform (React, FastAPI, PostgreSQL) on Delta Lake, and developed Python simulation triage and re-run tooling.',
+      topSkills: ['Python', 'PySpark', 'Databricks', 'Delta Lake', 'FastAPI', 'React', 'PostgreSQL'],
       type: 'Internship',
       logoImg: '/images/zoox.jpg',
       logo: '🚗'
@@ -22,47 +22,47 @@ const Experience = () => {
       company: 'Solakair',
       companyUrl: 'https://www.linkedin.com/company/solakair/',
       location: 'Remote',
-      period: 'Aug 2025 – Dec 2025',
-      description: 'Worked on real-time drone detection for counter-UAS systems, prototyping and optimizing computer vision models for embedded deployment and performance tradeoffs.',
-      topSkills: ['YOLO', 'TensorFlow', 'PyTorch', 'Python', 'Computer Vision'],
+      period: 'Sep 2025 – Dec 2025',
+      description: 'Improved detection inference speed by 15% in PyTorch by optimizing input resizing and post-processing. Cut model training time by 25% through dataset cleaning, noise filtering, and class balancing, and benchmarked YOLO vs. PicoDet on latency and FPS across edge runtimes.',
+      topSkills: ['PyTorch', 'YOLO', 'PicoDet', 'Python', 'Computer Vision'],
       type: 'Internship',
       logoImg: '/images/solakair.jpg',
       logo: '🧠'
     },
     {
       id: 0.5,
-      title: 'Officer',
-      company: 'AI and Machine Learning at SJSU',
+      title: 'Lead Officer',
+      company: 'AI/Machine Learning Club at SJSU',
       companyUrl: 'https://www.ai-ml-club-sjsu.com/',
       location: 'San José, CA',
-      period: 'Aug 2025 – Present',
-      description: 'Led the rebuild of the club website, collaborating with a cross-functional team to ship new features and improve platform reliability and authentication.',
-      topSkills: ['Next.js', 'React', 'TypeScript', 'Jira', 'Git'],
-      type: 'Part-time',
+      period: 'Aug 2025 – Aug 2026',
+      description: 'Supported 250+ members by leading a 5-developer team (Agile, Jira) to rebuild the club website with Next.js, React, and Supabase, deployed to Vercel via CI/CD. Grew active participation to 100+ attendees through AI and web development workshops.',
+      topSkills: ['Next.js', 'React', 'Supabase', 'Vercel', 'CI/CD', 'Jira'],
+      type: 'Leadership',
       logoImg: '/images/ai-ml-club.jpg',
       logo: '🌐'
     },
     {
       id: 1,
       title: 'Wireless Test Engineer',
-      company: 'UL Solutions',
+      company: 'UL Solutions Inc.',
       companyUrl: 'https://www.linkedin.com/company/ulsolutions/',
       location: 'Fremont, CA',
       period: 'May 2025 – Aug 2025',
-      description: 'Automated RF test configurations in Python, supporting Wi-Fi, Bluetooth, and 5G certification workflows.',
-      topSkills: ['Python', 'RF Testing', 'Wi-Fi', 'Bluetooth', '5G'],
+      description: 'Reduced test setup time by 40% by automating RF testing workflows (Wi-Fi, Bluetooth, 5G) in Python. Improved report accuracy by 20% with automated data-validation and protocol detection scripts, and caught critical pre-release bugs in Agile sprints.',
+      topSkills: ['Python', 'RF Testing', 'Wi-Fi', 'Bluetooth', '5G', 'Agile'],
       type: 'Internship',
       logoImg: '/images/ul.jpg',
       logo: '🔬'
     },
     {
       id: 2,
-      title: 'Teaching Assistant',
+      title: 'Computer Science Teaching Assistant',
       company: 'De Anza College',
       companyUrl: 'https://www.linkedin.com/school/de-anza-college/',
       location: 'Cupertino, CA',
       period: 'Mar 2024 – Jul 2024',
-      description: 'Supported C++ programming labs by helping students with data structures, algorithms, and debugging through hands-on mentoring.',
+      description: 'Raised course performance by 20% by mentoring 50+ students in C++ and Data Structures. Reinforced algorithms, OOP, and pointers by creating 30+ coding challenges and leading debugging sessions.',
       topSkills: ['C++', 'Data Structures', 'Algorithms', 'OOP'],
       type: 'Part-time',
       logoImg: '/images/deanza.jpg',
@@ -130,18 +130,18 @@ const Experience = () => {
 
                 {/* Content Card */}
                 <motion.div
-                  initial={{ opacity: 0, x: index % 2 === 0 ? -50 : 50 }}
+                  initial={{ opacity: 0, x: index % 2 === 0 ? 50 : -50 }}
                   whileInView={{ opacity: 1, x: 0 }}
                   transition={{ duration: 0.5, delay: index * 0.1 }}
                   viewport={{ once: true, margin: "-10px" }}
-                  className={`w-full md:w-1/2 pl-20 md:pl-0 ${index % 2 === 0 ? 'md:pr-8' : 'md:pl-8'
+                  className={`w-full md:w-1/2 pl-20 md:pl-0 ${index % 2 === 0 ? 'md:pl-8' : 'md:pr-8'
                     }`}
                 >
                   <div className="group relative bg-white dark:bg-gray-800 rounded-xl p-6 border border-gray-200 dark:border-gray-700 hover:border-primary-500/50 dark:hover:border-primary-500/50 hover:shadow-xl hover:shadow-primary-500/10 transition-all duration-300">
                     {/* Arrow for Desktop */}
-                    <div className={`hidden md:block absolute top-1/2 -translate-y-1/2 w-3 h-3 bg-white dark:bg-gray-800 border-t border-l border-gray-200 dark:border-gray-700 transform rotate-45 transition-colors duration-300 group-hover:border-primary-500/50 ${index % 2 === 0
-                      ? '-right-1.5 border-r border-b border-t-0 border-l-0' // Arrow on right for left item
-                      : '-left-1.5' // Arrow on left for right item
+                    <div className={`hidden md:block absolute top-1/2 -translate-y-1/2 w-3 h-3 bg-white dark:bg-gray-800 border-gray-200 dark:border-gray-700 transform rotate-45 transition-colors duration-300 group-hover:border-primary-500/50 ${index % 2 === 0
+                      ? '-left-1.5 border-b border-l' // Arrow on left for right-side card
+                      : '-right-1.5 border-t border-r' // Arrow on right for left-side card
                       }`} />
 
                     <div className="flex items-start gap-4">

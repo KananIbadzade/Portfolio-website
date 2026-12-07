@@ -7,22 +7,31 @@ const Projects = () => {
 
   const projects = [
     {
-      id: 8,
-      title: 'SpartanAdvisor',
-      description: 'AI-powered academic planning platform for SJSU students and advisors with transcript parsing, course roadmap generation, and an intelligent chatbot backed by real university data.',
-      topSkills: ['React', 'TypeScript', 'Supabase', 'PostgreSQL', 'OpenAI', 'Next.js'],
-      github: 'https://github.com/KananIbadzade/spartan-advisor',
+      id: 9,
+      title: 'FreshGuard',
+      description: 'Prevents AI agents from acting on stale data using version checks and optimistic concurrency control. Cuts unsafe write attempts by catching version conflicts and forcing a re-read before commit.',
+      topSkills: ['TypeScript', 'Convex', 'MCP SDK', 'Anthropic', 'React'],
+      github: 'https://github.com/KananIbadzade/FreshGuard',
+      live: '',
+      relatedTo: 'AI / Concurrency'
+    },
+    {
+      id: 6,
+      title: 'AI Research Assistant',
+      description: 'Chrome extension for AI-assisted research and auto-summarization that cuts research time by 40%, backed by a scalable Spring Boot API containerized with Docker on Render Cloud.',
+      topSkills: ['Java', 'Spring Boot', 'JavaScript', 'Docker', 'Render Cloud'],
+      github: 'https://github.com/KananIbadzade/Research-Assistant',
       live: '',
       relatedTo: 'AI / Full-Stack'
     },
     {
-      id: 6,
-      title: 'Research Assistant',
-      description: 'Chrome extension for researchers to summarize, paraphrase, cite, highlight, and take notes directly from web pages.',
-      topSkills: ['JavaScript', 'Java', 'Gemini API', 'Spring Boot'],
-      github: 'https://github.com/KananIbadzade/Research-Assistant',
+      id: 8,
+      title: 'SpartanAdvisor',
+      description: 'Full-stack academic planning platform with an LLM-powered assistant for personalized course plans, backed by a PostgreSQL schema, transcript parsing pipelines, and secure auth.',
+      topSkills: ['React', 'TypeScript', 'Supabase', 'PostgreSQL', 'OpenAI', 'Next.js'],
+      github: 'https://github.com/KananIbadzade/spartan-advisor',
       live: '',
-      relatedTo: 'AI/ML'
+      relatedTo: 'AI / Full-Stack'
     },
     {
       id: 5,
