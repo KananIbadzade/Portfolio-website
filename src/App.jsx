@@ -6,7 +6,7 @@ import About from './components/About'
 import Experience from './components/Experience'
 import Projects from './components/Projects'
 import Footer from './components/Footer'
-import Stars from './components/Stars'
+import Snow from './components/Snow'
 import DayParticles from './components/DayParticles'
 
 function AppContent() {
@@ -24,10 +24,10 @@ function AppContent() {
 
   if (isLoading) {
     return (
-      <div className="min-h-screen flex items-center justify-center bg-gray-50">
+      <div className="min-h-screen flex items-center justify-center bg-gray-50 dark:bg-gray-900">
         <div className="text-center">
           <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-primary-600 mx-auto"></div>
-          <p className="mt-4 text-gray-600">Loading...</p>
+          <p className="mt-4 text-gray-600 dark:text-gray-300">Loading...</p>
         </div>
       </div>
     )
@@ -35,9 +35,8 @@ function AppContent() {
 
   return (
     <div className="min-h-screen bg-transparent transition-colors duration-300 relative overflow-hidden">
-      {/* Original Stars effect with comets - Snow effect commented out below */}
-      {isDark ? <Stars /> : <DayParticles />}
-      {/* {isDark ? <Snow /> : <DayParticles />} */}
+      {/* Snow effect in dark mode, pastel particles in light mode */}
+      {isDark ? <Snow /> : <DayParticles />}
       <div className="relative z-20">
         <Navbar />
         <main>

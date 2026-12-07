@@ -9,7 +9,7 @@ const Footer = () => {
       name: 'GitHub',
       icon: Github,
       href: 'https://github.com/KananIbadzade',
-      color: 'hover:text-white'
+      color: 'hover:text-gray-900 dark:hover:text-white'
     },
     {
       name: 'LinkedIn',

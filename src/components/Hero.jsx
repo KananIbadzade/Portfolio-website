@@ -10,7 +10,7 @@ const Hero = () => {
   }
 
   return (
-    <section id="home" className="min-h-screen flex items-center justify-center pt-20 pb-32">
+    <section id="home" className="relative min-h-screen flex items-center justify-center pt-20 pb-32">
       <div className="max-w-5xl mx-auto px-6 sm:px-8 lg:px-12">
         <div className="flex flex-col items-center text-center space-y-8">
           {/* Profile Image */}
@@ -44,7 +44,7 @@ const Hero = () => {
               Kanan Ibadzade
             </h1>
             <p className="text-xl lg:text-2xl text-gray-600 dark:text-gray-300 font-light">
-              Computer Software Engineering @ San Jose State University
+              Software Engineering @ San Jose State University
             </p>
 
           </motion.div>
