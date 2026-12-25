@@ -65,8 +65,8 @@ const Projects = () => {
   ]
 
   return (
-    <section id="projects" className="py-10 border-b border-neutral-200 dark:border-neutral-800">
-      <h2 className="text-sm font-semibold text-[#111111] dark:text-white mb-6">
+    <section id="projects" className="scroll-mt-10 py-10 border-b border-neutral-200 dark:border-neutral-800">
+      <h2 className="text-sm font-semibold text-black dark:text-white mb-6">
         Selected Projects
       </h2>
 
@@ -79,7 +79,7 @@ const Projects = () => {
                   href={project.live || project.github}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-[15px] font-medium text-[#111111] dark:text-white hover:underline underline-offset-4"
+                  className="text-[15px] font-semibold text-black dark:text-white hover:underline underline-offset-4"
                 >
                   {project.title}
                 </a>
@@ -91,13 +91,13 @@ const Projects = () => {
                 )}
               </div>
 
-              <div className="flex items-center gap-3 text-xs text-neutral-500 dark:text-neutral-400">
+              <div className="flex items-center gap-3 text-xs text-neutral-800 dark:text-neutral-300">
                 {project.live && (
                   <a
                     href={project.live}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group inline-flex items-center gap-0.5 hover:text-[#111111] dark:hover:text-white transition-colors"
+                    className="group inline-flex items-center gap-0.5 hover:text-black dark:hover:text-white transition-colors"
                   >
                     Live
                     <ArrowUpRight size={12} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
@@ -108,7 +108,7 @@ const Projects = () => {
                     href={project.github}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group inline-flex items-center gap-0.5 hover:text-[#111111] dark:hover:text-white transition-colors"
+                    className="group inline-flex items-center gap-0.5 hover:text-black dark:hover:text-white transition-colors"
                   >
                     Code
                     <ArrowUpRight size={12} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
@@ -117,7 +117,7 @@ const Projects = () => {
               </div>
             </div>
 
-            <p className="text-sm leading-relaxed text-neutral-600 dark:text-neutral-400">
+            <p className="text-sm leading-relaxed text-black dark:text-neutral-300">
               {project.summary}
             </p>
 
@@ -125,7 +125,7 @@ const Projects = () => {
               {project.skills.map((skill) => (
                 <span
                   key={skill}
-                  className="skill-pill px-2.5 py-0.5 rounded-md font-mono-tech text-[11px] border border-neutral-200 dark:border-neutral-800 bg-white/80 dark:bg-neutral-900/70 text-neutral-600 dark:text-neutral-300 hover:text-[#111111] dark:hover:text-white cursor-default"
+                  className="skill-pill px-2.5 py-0.5 rounded-md font-mono-tech text-[11px] border border-neutral-300 dark:border-neutral-800 bg-white/90 dark:bg-neutral-900/70 text-black dark:text-neutral-200 cursor-default"
                 >
                   {skill}
                 </span>

@@ -48,8 +48,8 @@ const Experience = () => {
   ]
 
   return (
-    <section id="experience" className="py-10 border-b border-neutral-200 dark:border-neutral-800">
-      <h2 className="text-sm font-semibold text-[#111111] dark:text-white mb-6">
+    <section id="experience" className="scroll-mt-10 py-10 border-b border-neutral-200 dark:border-neutral-800">
+      <h2 className="text-sm font-semibold text-black dark:text-white mb-6">
         Experience
       </h2>
 
@@ -62,19 +62,19 @@ const Experience = () => {
                   href={item.companyUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="font-medium text-[#111111] dark:text-white hover:underline underline-offset-4"
+                  className="font-semibold text-black dark:text-white hover:underline underline-offset-4"
                 >
                   {item.company}
                 </a>
                 <span className="text-neutral-400 dark:text-neutral-600 mx-2">/</span>
-                <span className="text-neutral-700 dark:text-neutral-300">{item.role}</span>
+                <span className="text-black dark:text-neutral-200">{item.role}</span>
               </div>
-              <span className="font-mono-tech text-xs text-neutral-500 dark:text-neutral-400 flex-shrink-0">
+              <span className="font-mono-tech text-xs text-neutral-700 dark:text-neutral-400 flex-shrink-0">
                 {item.period}
               </span>
             </div>
 
-            <p className="text-sm leading-relaxed text-neutral-600 dark:text-neutral-400">
+            <p className="text-sm leading-relaxed text-black dark:text-neutral-300">
               {item.summary}
             </p>
           </div>

@@ -7,23 +7,23 @@ const Footer = () => {
         id="education"
         className="scroll-mt-10 space-y-3 pb-8 border-b border-neutral-200 dark:border-neutral-800"
       >
-        <h2 className="text-sm font-semibold text-[#111111] dark:text-white">
+        <h2 className="text-sm font-semibold text-black dark:text-white">
           Education
         </h2>
 
         <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-0.5 text-sm">
           <div>
-            <span className="font-medium text-[#111111] dark:text-white">San José State University</span>
+            <span className="font-semibold text-black dark:text-white">San José State University</span>
             <span className="text-neutral-400 dark:text-neutral-600 mx-2">/</span>
-            <span className="text-neutral-600 dark:text-neutral-400">B.S. in Software Engineering</span>
+            <span className="text-black dark:text-neutral-200">B.S. in Software Engineering</span>
           </div>
-          <span className="font-mono-tech text-xs text-neutral-500 dark:text-neutral-400">
+          <span className="font-mono-tech text-xs text-neutral-700 dark:text-neutral-400">
             Expected May 2027
           </span>
         </div>
       </section>
 
-      <div className="flex items-center justify-between text-xs text-neutral-500 dark:text-neutral-500">
+      <div className="flex items-center justify-between text-xs text-neutral-700 dark:text-neutral-400">
         <span>© {currentYear} Kanan Ibadzade</span>
         <span className="font-mono-tech">San Jose, CA</span>
       </div>
