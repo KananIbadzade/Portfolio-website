@@ -1,116 +1,105 @@
-import { motion } from 'framer-motion'
-import { Github, Linkedin, Mail, ArrowDown } from 'lucide-react'
+import { useTheme } from '../context/ThemeContext'
+import { Sun, Moon, Mail, Github, Linkedin, ArrowUpRight } from 'lucide-react'
 
 const Hero = () => {
-  const scrollToSection = (sectionId) => {
-    const element = document.getElementById(sectionId)
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' })
-    }
-  }
+  const { isDark, toggleTheme } = useTheme()
+
+  const navLinks = [
+    { label: 'About', href: '#about' },
+    { label: 'Experience', href: '#experience' },
+    { label: 'Projects', href: '#projects' },
+    { label: 'Education', href: '#education' }
+  ]
+
+  const socialLinks = [
+    { label: 'Email', href: 'mailto:kananibadzade@gmail.com', icon: Mail, external: false },
+    { label: 'GitHub', href: 'https://github.com/KananIbadzade', icon: Github, external: true },
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/kanan-ibadzade/', icon: Linkedin, external: true }
+  ]
 
   return (
-    <section id="home" className="relative min-h-screen flex items-center justify-center pt-20 pb-32">
-      <div className="max-w-5xl mx-auto px-6 sm:px-8 lg:px-12">
-        <div className="flex flex-col items-center text-center space-y-8">
-          {/* Profile Image */}
-          <motion.div
-            initial={{ opacity: 0, scale: 0.8 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.8, ease: "easeOut" }}
-            className="relative"
-          >
-            <div className="relative w-40 h-40 lg:w-48 lg:h-48">
-              <div className="absolute inset-0 rounded-full bg-gradient-to-r from-primary-400 via-primary-500 to-primary-600 animate-pulse opacity-20"></div>
-              <div className="relative w-full h-full rounded-full overflow-hidden border-2 border-gray-200 dark:border-gray-700">
-                <img
-                  src="/images/pfp2.jpg"
-                  alt="Kanan Ibadzade"
-                  loading="lazy"
-                  className="w-full h-full object-cover object-center"
-                />
-              </div>
-            </div>
-          </motion.div>
-
-          {/* Name and Intro */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.2, duration: 0.6 }}
-            className="space-y-4"
-          >
-            <h1 className="text-5xl lg:text-6xl font-bold text-gray-900 dark:text-white tracking-tight">
-              Kanan Ibadzade
-            </h1>
-            <p className="text-xl lg:text-2xl text-gray-600 dark:text-gray-300 font-light">
-              Software Engineering @ San Jose State University
-            </p>
-
-          </motion.div>
-
-          {/* Quick Links */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.4, duration: 0.6 }}
-            className="flex flex-wrap justify-center gap-3"
-          >
-            <motion.a
-              href="mailto:kananibadzade@gmail.com"
-              whileHover={{ scale: 1.05, y: -2 }}
-              whileTap={{ scale: 0.95 }}
-              className="inline-flex items-center gap-2 px-5 py-2.5 bg-gray-900 dark:bg-white text-white dark:text-gray-900 rounded-lg text-sm font-medium hover:bg-gray-800 dark:hover:bg-gray-100 transition-all"
+    <header id="home" className="pb-10 border-b border-neutral-200 dark:border-neutral-800">
+      {/* Quiet top bar with section shortcuts + theme toggle */}
+      <nav
+        aria-label="Section shortcuts"
+        className="flex flex-wrap items-center justify-between gap-4 pb-8 mb-8 border-b border-neutral-200/80 dark:border-neutral-800/70"
+      >
+        <div className="flex flex-wrap items-center gap-x-5 gap-y-1.5 text-xs font-medium text-neutral-700 dark:text-neutral-400">
+          {navLinks.map((item) => (
+            <a
+              key={item.label}
+              href={item.href}
+              className="hover:text-black dark:hover:text-white transition-colors"
             >
-              <Mail size={16} />
-              Contact
-            </motion.a>
-
-            <motion.a
-              href="https://github.com/KananIbadzade"
-              target="_blank"
-              rel="noopener noreferrer"
-              whileHover={{ scale: 1.05, y: -2 }}
-              whileTap={{ scale: 0.95 }}
-              className="inline-flex items-center gap-2 px-5 py-2.5 bg-gray-50 dark:bg-gray-800 text-gray-900 dark:text-white border border-gray-200 dark:border-gray-700 rounded-lg text-sm font-medium hover:border-gray-300 dark:hover:border-gray-600 transition-all"
-            >
-              <Github size={16} />
-              GitHub
-            </motion.a>
-
-            <motion.a
-              href="https://www.linkedin.com/in/kanan-ibadzade/"
-              target="_blank"
-              rel="noopener noreferrer"
-              whileHover={{ scale: 1.05, y: -2 }}
-              whileTap={{ scale: 0.95 }}
-              className="inline-flex items-center gap-2 px-5 py-2.5 bg-gray-50 dark:bg-gray-800 text-gray-900 dark:text-white border border-gray-200 dark:border-gray-700 rounded-lg text-sm font-medium hover:border-gray-300 dark:hover:border-gray-600 transition-all"
-            >
-              <Linkedin size={16} />
-              LinkedIn
-            </motion.a>
-          </motion.div>
-
-          {/* Scroll Indicator */}
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ delay: 0.8, duration: 0.6 }}
-            className="absolute bottom-8 left-1/2 transform -translate-x-1/2"
-          >
-            <motion.button
-              onClick={() => scrollToSection('about')}
-              animate={{ y: [0, 8, 0] }}
-              transition={{ duration: 2, repeat: Infinity }}
-              className="text-gray-400 dark:text-gray-500 hover:text-gray-600 dark:hover:text-gray-300 transition-colors"
-            >
-              <ArrowDown size={24} />
-            </motion.button>
-          </motion.div>
+              {item.label}
+            </a>
+          ))}
         </div>
+
+        <button
+          onClick={toggleTheme}
+          aria-label="Toggle theme"
+          className="p-1.5 rounded-lg text-neutral-700 dark:text-neutral-400 hover:text-black dark:hover:text-white hover:bg-neutral-100 dark:hover:bg-neutral-900 transition-colors"
+        >
+          {isDark ? <Sun size={15} /> : <Moon size={15} />}
+        </button>
+      </nav>
+
+      {/* Identity + social links */}
+      <div className="space-y-1">
+        <h1 className="text-2xl sm:text-3xl font-semibold tracking-tight text-black dark:text-white">
+          Kanan Ibadzade
+        </h1>
+        <p className="text-sm text-neutral-800 dark:text-neutral-300">
+          Software Engineer at Zoox
+        </p>
       </div>
-    </section>
+
+      <div className="mt-4 flex flex-wrap items-center gap-2">
+        {socialLinks.map((link) => (
+          <a
+            key={link.label}
+            href={link.href}
+            target={link.external ? '_blank' : undefined}
+            rel={link.external ? 'noopener noreferrer' : undefined}
+            className="group nav-link-pill inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium border border-neutral-300 dark:border-neutral-800 bg-white/90 dark:bg-neutral-900/70 text-black dark:text-neutral-200 hover:border-black dark:hover:border-neutral-300"
+          >
+            <link.icon size={13} />
+            <span>{link.label}</span>
+            {link.external && (
+              <ArrowUpRight
+                size={12}
+                className="opacity-60 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"
+              />
+            )}
+          </a>
+        ))}
+      </div>
+
+      {/* Bio + Mount Shasta photo */}
+      <div
+        id="about"
+        className="scroll-mt-10 mt-8 flex flex-col sm:flex-row sm:items-start justify-between gap-6 sm:gap-8"
+      >
+        <p className="text-[15px] leading-relaxed text-black dark:text-neutral-200 flex-1">
+          Software Engineering student at San José State University. Outside of engineering, I spend my free time visiting national parks, hiking, playing soccer, and listening to podcasts.
+        </p>
+
+        <figure className="w-full sm:w-56 flex-shrink-0 space-y-1.5">
+          <div className="overflow-hidden rounded-xl border border-neutral-200 dark:border-neutral-800 aspect-[4/3]">
+            <img
+              src="/images/mount-shasta.jpg"
+              alt="Kanan hiking near Mount Shasta, California"
+              className="w-full h-full object-cover object-center"
+            />
+          </div>
+          <figcaption className="font-mono-tech text-[11px] text-neutral-700 dark:text-neutral-400 text-right">
+            Mount Shasta, CA
+          </figcaption>
+        </figure>
+      </div>
+    </header>
   )
 }
 
-export default Hero 
+export default Hero
