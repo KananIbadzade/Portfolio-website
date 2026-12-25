@@ -7,6 +7,24 @@ const Projects = () => {
 
   const projects = [
     {
+      id: 10,
+      title: 'SJSU Simulator',
+      description: 'Unofficial 1:1 scale multiplayer 3D browser world of San José State University featuring 75 hand-built landmarks, USGS LiDAR terrain, live chat, and up to 100 concurrent visitors.',
+      topSkills: ['Three.js', 'JavaScript', 'OpenStreetMap', 'USGS LiDAR', 'Cloudflare Pages'],
+      github: 'https://github.com/KananIbadzade/sjsusimulator',
+      live: 'https://sjsu-simulator.pages.dev/',
+      relatedTo: '3D / Multiplayer'
+    },
+    {
+      id: 11,
+      title: 'Decentralized P2P Virtual Space',
+      description: 'Senior project building a decentralized spatial conference hall and breakout rooms streaming audio, video, screen shares, and a shared whiteboard directly P2P over WebRTC and Trystero.',
+      topSkills: ['TypeScript', 'React', 'WebRTC', 'Trystero', 'Node.js'],
+      github: 'https://github.com/KananIbadzade/FA26-CMPE-195A_sr-project-Group-6-Carlos-Rojas',
+      live: '',
+      relatedTo: 'Senior Project · In Progress'
+    },
+    {
       id: 9,
       title: 'FreshGuard',
       description: 'Prevents AI agents from acting on stale data using version checks and optimistic concurrency control. Cuts unsafe write attempts by catching version conflicts and forcing a re-read before commit.',
