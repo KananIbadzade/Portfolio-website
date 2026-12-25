@@ -8,7 +8,7 @@ const Projects = () => {
       status: '',
       summary:
         'Unofficial 1:1 scale multiplayer 3D browser world of San José State University with 75 landmarks, USGS LiDAR terrain, and live chat for up to 100 concurrent visitors.',
-      stack: 'Three.js, JavaScript, OpenStreetMap, USGS LiDAR, Cloudflare Pages',
+      skills: ['Three.js', 'JavaScript', 'OpenStreetMap', 'USGS LiDAR', 'Cloudflare Pages'],
       github: 'https://github.com/KananIbadzade/sjsusimulator',
       live: 'https://sjsu-simulator.pages.dev/'
     },
@@ -18,7 +18,7 @@ const Projects = () => {
       status: 'In Progress',
       summary:
         'Senior project building a serverless spatial conference hall and breakout rooms streaming audio, video, screen shares, and a shared whiteboard directly P2P over WebRTC.',
-      stack: 'TypeScript, React, WebRTC, Trystero, Node.js',
+      skills: ['TypeScript', 'React', 'WebRTC', 'Trystero', 'Node.js'],
       github: 'https://github.com/KananIbadzade/FA26-CMPE-195A_sr-project-Group-6-Carlos-Rojas',
       live: ''
     },
@@ -28,7 +28,7 @@ const Projects = () => {
       status: '',
       summary:
         'Prevents AI agents from acting on stale data using version checks and optimistic concurrency control, forcing a re-read on conflict before commit.',
-      stack: 'TypeScript, Convex, MCP SDK, Anthropic, React',
+      skills: ['TypeScript', 'Convex', 'MCP SDK', 'React'],
       github: 'https://github.com/KananIbadzade/FreshGuard',
       live: ''
     },
@@ -38,7 +38,7 @@ const Projects = () => {
       status: '',
       summary:
         'Chrome extension for AI-assisted research and auto-summarization cutting research time by 40%, served by a Dockerized Spring Boot API.',
-      stack: 'Java, Spring Boot, JavaScript, Docker, Render Cloud',
+      skills: ['Java', 'Spring Boot', 'JavaScript', 'Docker'],
       github: 'https://github.com/KananIbadzade/Research-Assistant',
       live: ''
     },
@@ -48,7 +48,7 @@ const Projects = () => {
       status: '',
       summary:
         'Full-stack course planning platform with an LLM assistant, transcript parsing pipelines, PostgreSQL schema, and secure auth.',
-      stack: 'Next.js, React, TypeScript, Supabase, PostgreSQL, OpenAI',
+      skills: ['Next.js', 'React', 'TypeScript', 'Supabase', 'PostgreSQL'],
       github: 'https://github.com/KananIbadzade/spartan-advisor',
       live: ''
     },
@@ -58,7 +58,7 @@ const Projects = () => {
       status: '',
       summary:
         'Machine learning regression model predicting Olympic medal counts from GDP, population, and historical country performance data.',
-      stack: 'Python, Pandas, scikit-learn',
+      skills: ['Python', 'Pandas', 'scikit-learn'],
       github: 'https://github.com/KananIbadzade/olympics-prediction',
       live: ''
     }
@@ -70,9 +70,9 @@ const Projects = () => {
         Selected Projects
       </h2>
 
-      <div className="space-y-6">
+      <div className="space-y-7">
         {projects.map((project) => (
-          <div key={project.id} className="space-y-1">
+          <div key={project.id} className="space-y-2">
             <div className="flex flex-wrap items-baseline justify-between gap-2">
               <div className="flex flex-wrap items-center gap-2">
                 <a
@@ -97,10 +97,10 @@ const Projects = () => {
                     href={project.live}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-0.5 hover:text-[#111111] dark:hover:text-white transition-colors"
+                    className="group inline-flex items-center gap-0.5 hover:text-[#111111] dark:hover:text-white transition-colors"
                   >
                     Live
-                    <ArrowUpRight size={12} />
+                    <ArrowUpRight size={12} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                   </a>
                 )}
                 {project.github && (
@@ -108,10 +108,10 @@ const Projects = () => {
                     href={project.github}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-0.5 hover:text-[#111111] dark:hover:text-white transition-colors"
+                    className="group inline-flex items-center gap-0.5 hover:text-[#111111] dark:hover:text-white transition-colors"
                   >
                     Code
-                    <ArrowUpRight size={12} />
+                    <ArrowUpRight size={12} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                   </a>
                 )}
               </div>
@@ -121,9 +121,16 @@ const Projects = () => {
               {project.summary}
             </p>
 
-            <p className="font-mono-tech text-xs text-neutral-500 dark:text-neutral-500">
-              {project.stack}
-            </p>
+            <div className="flex flex-wrap gap-1.5 pt-0.5">
+              {project.skills.map((skill) => (
+                <span
+                  key={skill}
+                  className="skill-pill px-2.5 py-0.5 rounded-md font-mono-tech text-[11px] border border-neutral-200 dark:border-neutral-800 bg-white/80 dark:bg-neutral-900/70 text-neutral-600 dark:text-neutral-300 hover:text-[#111111] dark:hover:text-white cursor-default"
+                >
+                  {skill}
+                </span>
+              ))}
+            </div>
           </div>
         ))}
       </div>

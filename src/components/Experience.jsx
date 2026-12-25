@@ -4,10 +4,10 @@ const Experience = () => {
       id: 'zoox',
       company: 'Zoox',
       companyUrl: 'https://zoox.com/',
-      role: 'Software Engineer Intern',
+      role: 'Software Engineer',
       period: 'Jan 2026 – Present',
       summary:
-        'Cut manual safety metric calculation time by 80% with Python/PySpark/Databricks pipelines and built an autonomy validation platform on Delta Lake.'
+        'System Design and Mission Assurance (SDMA) team — building data pipelines and autonomy validation tools, focused on backend systems, data infrastructure, and applied machine learning.'
     },
     {
       id: 'aiml-club',
@@ -16,25 +16,25 @@ const Experience = () => {
       role: 'Lead Officer',
       period: 'Aug 2025 – Aug 2026',
       summary:
-        'Led a 5-developer team rebuilding the club platform (Next.js, React, Supabase) for 250+ members and grew workshop attendance to 100+.'
+        'Led the rebuild of the club website, collaborating with a cross-functional team to ship new features and improve platform reliability and authentication.'
     },
     {
       id: 'solakair',
       company: 'Solakair',
       companyUrl: 'https://www.linkedin.com/company/solakair/',
-      role: 'Machine Learning Intern',
+      role: 'Machine Learning Engineer',
       period: 'Sep 2025 – Dec 2025',
       summary:
-        'Improved PyTorch detection inference speed by 15%, cut training time by 25%, and benchmarked YOLO vs. PicoDet on edge runtimes.'
+        'Worked on real-time drone detection for counter-UAS systems, prototyping and optimizing computer vision models for embedded deployment and performance tradeoffs.'
     },
     {
       id: 'ul',
       company: 'UL Solutions Inc.',
       companyUrl: 'https://www.linkedin.com/company/ulsolutions/',
-      role: 'Wireless Test Engineer Intern',
+      role: 'Wireless Test Engineer',
       period: 'May 2025 – Aug 2025',
       summary:
-        'Reduced RF test setup time by 40% automating Wi-Fi, Bluetooth, and 5G workflows in Python and improved report accuracy by 20%.'
+        'Automated RF test configurations in Python, supporting Wi-Fi, Bluetooth, and 5G certification workflows.'
     },
     {
       id: 'deanza',
@@ -43,7 +43,7 @@ const Experience = () => {
       role: 'CS Teaching Assistant',
       period: 'Mar 2024 – Jul 2024',
       summary:
-        'Mentored 50+ students in C++ and Data Structures, raising course performance by 20% and authoring 30+ coding challenges.'
+        'Supported C++ programming labs by helping students with data structures, algorithms, and debugging through hands-on mentoring.'
     }
   ]
 

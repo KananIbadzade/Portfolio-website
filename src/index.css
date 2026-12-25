@@ -28,3 +28,61 @@
     font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
   }
 }
+
+/* Illuminated Architectural Grid */
+.bg-line-grid {
+  background-image:
+    linear-gradient(to right, rgba(17, 17, 17, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(17, 17, 17, 0.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.dark .bg-line-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+}
+
+.bg-grid-spotlight {
+  background-image:
+    linear-gradient(to right, rgba(37, 99, 235, 0.22) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(37, 99, 235, 0.22) 1px, transparent 1px);
+  background-size: 40px 40px;
+  -webkit-mask-image: radial-gradient(240px circle at var(--mx, -500px) var(--my, -500px), black 0%, transparent 75%);
+  mask-image: radial-gradient(240px circle at var(--mx, -500px) var(--my, -500px), black 0%, transparent 75%);
+}
+
+.dark .bg-grid-spotlight {
+  background-image:
+    linear-gradient(to right, rgba(96, 165, 250, 0.3) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(96, 165, 250, 0.3) 1px, transparent 1px);
+}
+
+/* Interactive Pills */
+.skill-pill {
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease, color 180ms ease;
+}
+
+.skill-pill:hover {
+  transform: translateY(-1px);
+  border-color: rgba(37, 99, 235, 0.45);
+  box-shadow: 0 0 12px rgba(37, 99, 235, 0.16);
+}
+
+.dark .skill-pill:hover {
+  border-color: rgba(96, 165, 250, 0.5);
+  box-shadow: 0 0 14px rgba(96, 165, 250, 0.22);
+}
+
+.nav-link-pill {
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease, background-color 180ms ease, color 180ms ease;
+}
+
+.nav-link-pill:hover {
+  transform: translateY(-1.5px);
+  box-shadow: 0 4px 14px rgba(17, 17, 17, 0.08);
+}
+
+.dark .nav-link-pill:hover {
+  box-shadow: 0 4px 16px rgba(96, 165, 250, 0.14);
+}
