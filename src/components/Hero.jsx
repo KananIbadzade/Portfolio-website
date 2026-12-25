@@ -82,7 +82,7 @@ const Hero = () => {
         className="scroll-mt-10 mt-8 flex flex-col sm:flex-row sm:items-start justify-between gap-6 sm:gap-8"
       >
         <p className="text-[15px] leading-relaxed text-black dark:text-neutral-200 flex-1">
-          Software Engineering student at San José State University. Outside of engineering, I spend my free time visiting national parks, hiking, playing soccer, and reading books.
+          Software Engineering student at San José State University. Outside of engineering, I spend my free time visiting national parks, hiking, playing soccer, and listening to podcasts.
         </p>
 
         <figure className="w-full sm:w-56 flex-shrink-0 space-y-1.5">
