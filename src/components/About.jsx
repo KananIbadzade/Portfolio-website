@@ -25,13 +25,10 @@ const About = () => {
             </h2>
             <div className="space-y-4 text-gray-600 dark:text-gray-300 leading-relaxed">
               <p>
-                Originally from 🇦🇿, I moved to the Bay Area at 17 and discovered my passion for software engineering. I am currently studying at San José State University, focusing on building practical solutions that make a difference.
+                Software Engineering student at San José State University (May 2027) and Software Engineer Intern at Zoox, building perception safety-assurance pipelines and autonomy validation tools.
               </p>
               <p>
-                I am interested in infrastructure and cloud computing, machine learning and computer vision. In the long term, I'm excited about robotics and autonomous vehicles.
-              </p>
-              <p>
-                Some of my favorite movies that inspired me include Real Steel and The Social Network. Outside of school and work, you'll probably find me playing soccer, lifting at the gym, cooking something new, or hiking. Fun fact: I am a polyglot, fluent in four languages and currently learning Spanish, so feel free to say hola!
+                Previously built real-time computer vision models at Solakair and automated RF testing workflows at UL Solutions. I focus on backend systems, data infrastructure, and applied machine learning.
               </p>
             </div>
           </div>
