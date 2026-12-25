@@ -7,7 +7,7 @@ const Experience = () => {
       role: 'Software Engineer Intern',
       period: 'Jan 2026 – Present',
       summary:
-        'Cut manual safety metric calculation time by 80% with Python, PySpark, and Databricks pipelines. Built a full-stack autonomy validation platform (React, FastAPI, PostgreSQL) on Delta Lake and Python simulation triage tooling.'
+        'Cut manual safety metric calculation time by 80% with Python/PySpark/Databricks pipelines and built an autonomy validation platform on Delta Lake.'
     },
     {
       id: 'aiml-club',
@@ -16,7 +16,7 @@ const Experience = () => {
       role: 'Lead Officer',
       period: 'Aug 2025 – Aug 2026',
       summary:
-        'Led a 5-developer team rebuilding the club platform (Next.js, React, Supabase, Vercel CI/CD) for 250+ members and grew workshop participation to 100+ attendees.'
+        'Led a 5-developer team rebuilding the club platform (Next.js, React, Supabase) for 250+ members and grew workshop attendance to 100+.'
     },
     {
       id: 'solakair',
@@ -25,7 +25,7 @@ const Experience = () => {
       role: 'Machine Learning Intern',
       period: 'Sep 2025 – Dec 2025',
       summary:
-        'Improved PyTorch detection inference speed by 15%, cut training time by 25% through dataset curation, and benchmarked YOLO vs. PicoDet on edge runtimes.'
+        'Improved PyTorch detection inference speed by 15%, cut training time by 25%, and benchmarked YOLO vs. PicoDet on edge runtimes.'
     },
     {
       id: 'ul',
@@ -34,7 +34,7 @@ const Experience = () => {
       role: 'Wireless Test Engineer Intern',
       period: 'May 2025 – Aug 2025',
       summary:
-        'Reduced RF test setup time by 40% automating Wi-Fi, Bluetooth, and 5G workflows in Python and improved report accuracy by 20% with validation scripts.'
+        'Reduced RF test setup time by 40% automating Wi-Fi, Bluetooth, and 5G workflows in Python and improved report accuracy by 20%.'
     },
     {
       id: 'deanza',

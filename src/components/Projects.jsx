@@ -24,7 +24,7 @@ const Projects = () => {
     },
     {
       id: 'freshguard',
-      title: 'FreshGuard',
+      title: 'FreshGuard — MCP State Concurrency Layer',
       status: '',
       summary:
         'Prevents AI agents from acting on stale data using version checks and optimistic concurrency control, forcing a re-read on conflict before commit.',
@@ -44,12 +44,22 @@ const Projects = () => {
     },
     {
       id: 'spartan-advisor',
-      title: 'SpartanAdvisor',
+      title: 'AI Academic Planner (SpartanAdvisor)',
       status: '',
       summary:
         'Full-stack course planning platform with an LLM assistant, transcript parsing pipelines, PostgreSQL schema, and secure auth.',
       stack: 'Next.js, React, TypeScript, Supabase, PostgreSQL, OpenAI',
       github: 'https://github.com/KananIbadzade/spartan-advisor',
+      live: ''
+    },
+    {
+      id: 'medals-predictor',
+      title: 'Medals Predictor',
+      status: '',
+      summary:
+        'Machine learning regression model predicting Olympic medal counts from GDP, population, and historical country performance data.',
+      stack: 'Python, Pandas, scikit-learn',
+      github: 'https://github.com/KananIbadzade/olympics-prediction',
       live: ''
     }
   ]
