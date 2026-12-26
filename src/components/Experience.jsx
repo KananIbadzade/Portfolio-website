@@ -4,7 +4,7 @@ const Experience = () => {
       id: 'zoox',
       company: 'Zoox',
       companyUrl: 'https://zoox.com/',
-      role: 'Software Engineer',
+      role: 'Software Engineer Intern',
       period: 'Jan 2026 – Present',
       summary:
         'System Design and Mission Assurance (SDMA) team — building data pipelines and autonomy validation tools, focused on backend systems, data infrastructure, and applied machine learning.'
@@ -22,7 +22,7 @@ const Experience = () => {
       id: 'solakair',
       company: 'Solakair',
       companyUrl: 'https://www.linkedin.com/company/solakair/',
-      role: 'Machine Learning Engineer',
+      role: 'Machine Learning Intern',
       period: 'Sep 2025 – Dec 2025',
       summary:
         'Worked on real-time drone detection for counter-UAS systems, prototyping and optimizing computer vision models for embedded deployment and performance tradeoffs.'
@@ -31,7 +31,7 @@ const Experience = () => {
       id: 'ul',
       company: 'UL Solutions Inc.',
       companyUrl: 'https://www.linkedin.com/company/ulsolutions/',
-      role: 'Wireless Test Engineer',
+      role: 'Wireless Test Engineer Intern',
       period: 'May 2025 – Aug 2025',
       summary:
         'Automated RF test configurations in Python, supporting Wi-Fi, Bluetooth, and 5G certification workflows.'

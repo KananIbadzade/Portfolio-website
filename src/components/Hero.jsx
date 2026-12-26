@@ -51,7 +51,7 @@ const Hero = () => {
           Kanan Ibadzade
         </h1>
         <p className="text-sm text-neutral-800 dark:text-neutral-300">
-          Software Engineer at Zoox
+          Software Engineer Intern at Zoox
         </p>
       </div>
 
