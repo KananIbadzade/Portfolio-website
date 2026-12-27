@@ -14,13 +14,13 @@ const Projects = () => {
     },
     {
       id: 'p2p-virtual-space',
-      title: 'Decentralized P2P Virtual Space',
+      title: 'PeerHall — Decentralized P2P Virtual Space',
       status: 'In Progress',
       summary:
         'Senior project building a serverless spatial conference hall and breakout rooms streaming audio, video, screen shares, and a shared whiteboard directly P2P over WebRTC.',
       skills: ['TypeScript', 'React', 'WebRTC', 'Trystero', 'Node.js'],
       github: 'https://github.com/KananIbadzade/FA26-CMPE-195A_sr-project-Group-6-Carlos-Rojas',
-      live: ''
+      live: 'https://g6-conference.onrender.com/'
     },
     {
       id: 'freshguard',
